@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="THE UNLISTED — an experimental digital archive by CognitiveShadows03 (TherealCitali). Tech explorer, photographer, Android ADB specialist. LunarTune, ShadowRPC, TaskPilot, LunarTune Desktop.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B0C0E">
+  <meta name="author" content="CognitiveShadows03">
+  <title>CognitiveShadows03</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true" data-phase="loading">
+
+    <div class="loader__panel" id="loader-panel">
+
+      <div class="loader__chrome">
+        <span class="loader__dot loader__dot--rose" aria-hidden="true"></span>
+        <span class="loader__dot loader__dot--amber" aria-hidden="true"></span>
+        <span class="loader__dot loader__dot--mint" aria-hidden="true"></span>
+        <span class="loader__path">~/cs03 — archive</span>
+      </div>
+
+      <div class="loader__lines" id="loader-lines">
+        <div class="loader__line" data-step="1">
+          <span class="loader__prompt" aria-hidden="true">$</span>
+          <span class="loader__cmd-text">ssh git@cs03-archive</span>
+        </div>
+        <div class="loader__line" data-step="2">
+          <span class="loader__prompt" aria-hidden="true">></span>
+          <span class="loader__cmd-text">mount /dev/core &amp;&amp; ./bypass</span>
+        </div>
+        <div class="loader__line" data-step="3">
+          <span class="loader__prompt" aria-hidden="true">$</span>
+          <span class="loader__cmd-text">./serve</span>
+        </div>
+        <div class="loader__footer">
+          <span class="loader__ready loader__cursor" id="loader-ready" aria-hidden="true">ready — localhost:8000</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to archive contents</a>
+
+
+  <aside class="chapter-nav" aria-label="Chapter navigation">
+    <a class="chapter-nav__home" href="#top" aria-label="CognitiveShadows03 — back to top">
+      <span class="chapter-nav__mark" aria-hidden="true">CS</span>
+    </a>
+
+    <nav class="chapter-nav__list" aria-label="Sections">
+      <ol>
+        <li>
+          <a href="#top" data-target="top" aria-current="location">
+            <span class="chapter-nav__num">01</span>
+            <span class="chapter-nav__label">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="#work" data-target="work">
+            <span class="chapter-nav__num">02</span>
+            <span class="chapter-nav__label">Work</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" data-target="about">
+            <span class="chapter-nav__num">03</span>
+            <span class="chapter-nav__label">Profile</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" data-target="contact">
+            <span class="chapter-nav__num">04</span>
+            <span class="chapter-nav__label">Contact</span>
+          </a>
+        </li>
+      </ol>
+    </nav>
+
+    <a class="chapter-nav__github" href="https://github.com/cognitiveshadows03"
+       rel="noopener noreferrer" target="_blank"
+       aria-label="CognitiveShadows03 on GitHub">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"
+           fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.39.97.01 1.95.14 2.86.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.55C20.71 21.39 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/>
+      </svg>
+    </a>
+  </aside>
+
+
+  <header class="archive-header" id="top">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="CognitiveShadows03 — back to top">
+        <span class="wordmark__name">CognitiveShadows03</span>
+      </a>
+
+      <nav class="archive-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-heading">
+
+      <div class="scroll-reveal scroll-reveal--up scroll-reveal--intro" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <div class="hero__grid">
+
+            <div class="hero__main">
+              <h1 class="hero__heading" id="hero-heading">
+                <span class="hero__line hero__line--a">NOT BUILT TO</span>
+                <span class="hero__line hero__line--b">STAY
+                  <span class="hero__accent">ORDINARY.</span>
+                </span>
+              </h1>
+
+              <p class="hero__lede">
+                Independent software development. Android experiments.
+                Systems worth exploring.
+              </p>
+
+              <aside class="hero__meta" aria-hidden="false">
+                <dl class="meta-stack">
+                  <div class="meta-row">
+                    <dt>INDEX</dt>
+                    <dd>001/∞</dd>
+                  </div>
+                  <div class="meta-row">
+                    <dt>RECORD</dt>
+                    <dd>CS03—ARCHIVE</dd>
+                  </div>
+                  <div class="meta-row">
+                    <dt>HANDLES</dt>
+                    <dd>CS03 · Citali</dd>
+                  </div>
+                  <div class="meta-row">
+                    <dt>VERSION</dt>
+                    <dd>7.6.0-Alpha</dd>
+                  </div>
+                  <div class="meta-row">
+                    <dt>FILED</dt>
+                    <dd>2026-Q4</dd>
+                  </div>
+                </dl>
+
+                <p class="hero__aside-note">
+                  An independent software lab focused on intelligent automation and open-source media. Building tools that give users control back—from AI-driven Android workflows to uncompromised experiences.
+                </p>
+              </aside>
+
+              <div class="hero__actions">
+                <a class="cta cta--primary" href="#work">
+                  <span class="cta__label">EXPLORE SELECTED WORK</span>
+                  <span class="cta__arrow" aria-hidden="true">↓</span>
+                </a>
+                <a class="cta cta--ghost" href="https://github.com/cognitiveshadows03"
+                   rel="noopener noreferrer" target="_blank">
+                  <svg class="cta__icon" viewBox="0 0 24 24" width="14" height="14"
+                       aria-hidden="true" fill="currentColor"
+                       xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.72-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.39.97.01 1.95.14 2.86.39 2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.67.8.55C20.71 21.39 24 17.08 24 12 24 5.73 18.27.5 12 .5z"/>
+                  </svg>
+                  <span class="cta__label">VIEW GITHUB</span>
+                </a>
+              </div>
+
+            <div class="hero__void" aria-hidden="true">
+              <span class="vertical-label">CS03</span>
+            </div>
+
+          </div>
+        </div>
+        <span class="scroll-reveal__impact" aria-hidden="true"></span>
+      </div>
+    </section>
+
+
+    <section class="selected-work" id="work" aria-labelledby="work-heading">
+      <div class="scroll-reveal scroll-reveal--up" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <header class="section-head">
+            <div class="section-head__index">
+              <span class="section-num">§ 02</span>
+              <span class="section-rule" aria-hidden="true"></span>
+            </div>
+            <h2 class="section-title" id="work-heading">SELECTED WORK</h2>
+            <p class="section-note">
+              Four verified entries from two linked accounts. Each is presented
+              as found, not as a product to be sold. Forks and parents are
+              credited honestly.
+            </p>
+          </header>
+        </div>
+        <span class="scroll-reveal__impact" aria-hidden="true"></span>
+      </div>
+
+      <article class="entry entry--lunartune" id="lunartune">
+        <div class="entry__index" aria-hidden="true">
+              <span class="entry__num">01</span>
+              <span class="entry__num-label">/ ENTRY</span>
+            </div>
+      <div class="scroll-reveal" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <div class="entry__body">
+              <header class="entry__head">
+                <p class="entry__kicker">
+                  <span class="kicker-dot" aria-hidden="true"></span>
+                  OPEN-SOURCE / ANDROID / MEDIA
+                </p>
+                <div class="entry__title-row">
+                  <img class="entry__icon" src="assets/projects/lunartune-01.webp" alt="LunarTune launcher icon" loading="lazy" width="48" height="48">
+                  <h3 class="entry__title entry__title--xl">LunarTune</h3>
+                </div>
+                <p class="entry__tagline">
+                  A revamped YouTube Music experience on Android — high-performance,
+                  privacy-focused, forked from ArchiveTune.
+                </p>
+
+                <ul class="tag-row" aria-label="Tech stack">
+                  <span class="tag-chip">KOTLIN</span>
+                  <span class="tag-chip">JETPACK COMPOSE</span>
+                  <span class="tag-chip">ANDROID</span>
+                  <span class="tag-chip">GPL</span>
+                  <span class="tag-chip">FORK</span>
+                </ul>
+              </header>
+              <div class="entry__zones">
+                <div class="zone zone--desc">
+                  <h4 class="zone__label">/ DESCRIPTION</h4>
+                  <p>
+                    Custom fork of ArchiveTune (by rukamori) — a YouTube Music
+                    player built from the ground up. Ad-free, background listening,
+                    multiple accounts with quick switching, local file playback.
+                  </p>
+                </div>
+
+                <div class="zone zone--tech">
+                  <h4 class="zone__label">/ TECHNICAL</h4>
+                  <dl class="spec">
+                    <div><dt>Platform</dt><dd>Android</dd></div>
+                    <div><dt>Type</dt><dd>Fork of ArchiveTune</dd></div>
+                    <div><dt>Parent</dt><dd>rukamori / ArchiveTune</dd></div>
+                    <div><dt>License</dt><dd>GNU (GPL)</dd></div>
+                    <div><dt>Status</dt><dd>Active</dd></div>
+                    <div><dt>Source</dt><dd><a class="ext-link" href="https://github.com/cognitiveshadows03/LunarTune" rel="noopener noreferrer" target="_blank">github.com/CS03/LunarTune<span class="ext-arrow" aria-hidden="true"> ↗</span></a></dd></div>
+                  </dl>
+                </div>
+
+                <div class="zone zone--notes">
+                  <h4 class="zone__label">/ FEATURES</h4>
+                  <p>
+                    Loudness normalization · tempo, pitch &amp; speed controls · synced lyrics with AI translation · music recognition · Spotify import · Last.fm scrobbling.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </article>
+
+
+      <article class="entry entry--shadowrpc" id="shadowrpc">
+        <div class="entry__index" aria-hidden="true">
+              <span class="entry__num">02</span>
+              <span class="entry__num-label">/ ENTRY</span>
+            </div>
+      <div class="scroll-reveal scroll-reveal--right" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <div class="entry__body entry__body--reverse">
+              <header class="entry__head">
+                <p class="entry__kicker">
+                  <span class="kicker-dot" aria-hidden="true"></span>
+                  ANDROID / DISCORD / PRESENCE
+                </p>
+                <div class="entry__title-row">
+                  <img class="entry__icon" src="assets/projects/shadowrpc.webp" alt="ShadowRPC launcher icon" loading="lazy" width="48" height="48">
+                  <h3 class="entry__title entry__title--lg">ShadowRPC</h3>
+                </div>
+                <p class="entry__tagline">
+                  Discord Rich Presence from your side of the screen. Turns selected
+                  foreground apps into Discord activity.
+                </p>
+
+                <ul class="tag-row" aria-label="Tech stack">
+                  <span class="tag-chip">KOTLIN</span>
+                  <span class="tag-chip">JETPACK COMPOSE</span>
+                  <span class="tag-chip">ANDROID</span>
+                  <span class="tag-chip">OAUTH2</span>
+                  <span class="tag-chip">GPL</span>
+                </ul>
+              </header>
+
+              <div class="entry__zones entry__zones--compact">
+                <div class="zone">
+                  <h4 class="zone__label">/ DESCRIPTION</h4>
+                  <p>
+                    Publishes your selected Android foreground apps to Discord as
+                    activity. No bot setup, no pasted user tokens — sign in through
+                    Discord OAuth2 with PKCE.
+                  </p>
+                </div>
+                <div class="zone zone--tech">
+                  <h4 class="zone__label">/ TECHNICAL</h4>
+                  <dl class="spec">
+                    <div><dt>Platform</dt><dd>Android</dd></div>
+                    <div><dt>Stack</dt><dd>Kotlin · Jetpack Compose</dd></div>
+                    <div><dt>Auth</dt><dd>Discord OAuth2 + PKCE</dd></div>
+                    <div><dt>License</dt><dd>GNU (GPL)</dd></div>
+                    <div><dt>Status</dt><dd>Shipping</dd></div>
+                    <div><dt>Source</dt><dd><a class="ext-link" href="https://github.com/TherealCitali/ShadowRPC" rel="noopener noreferrer" target="_blank">github.com/Citali/ShadowRPC<span class="ext-arrow" aria-hidden="true"> ↗</span></a></dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="entry entry--taskpilot" id="taskpilot">
+        <div class="entry__index" aria-hidden="true">
+              <span class="entry__num">03</span>
+              <span class="entry__num-label">/ ENTRY</span>
+            </div>
+      <div class="scroll-reveal" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <div class="entry__body">
+              <header class="entry__head entry__head--dense">
+                <p class="entry__kicker">
+                  <span class="kicker-dot" aria-hidden="true"></span>
+                  ANDROID / AI / AUTOMATION
+                </p>
+                <div class="entry__title-row">
+                  <img class="entry__icon" src="assets/projects/taskpilot.webp" alt="TaskPilot launcher icon" loading="lazy" width="48" height="48">
+                  <h3 class="entry__title entry__title--md">TaskPilot</h3>
+                </div>
+                <p class="entry__tagline">
+                  Careful, user-authorized AI automation for Android. Observes the UI,
+                  proposes a plan, performs one validated action at a time through
+                  Accessibility Service.
+                </p>
+
+                <ul class="tag-row" aria-label="Tech stack">
+                  <span class="tag-chip">KOTLIN</span>
+                  <span class="tag-chip">JETPACK COMPOSE</span>
+                  <span class="tag-chip">ANDROID</span>
+                  <span class="tag-chip">ACCESSIBILITY</span>
+                  <span class="tag-chip">MIT</span>
+                </ul>
+              </header>
+
+              <div class="watchlab-grid">
+                <div class="protocol-panel" aria-label="TaskPilot technical annotations">
+                  <h4 class="zone__label">/ HOW IT WORKS</h4>
+                  <p class="protocol-text">
+                    Type an instruction, approve the plan, watch it run through
+                    Android's Accessibility Service. Stops rather than guesses.
+                  </p>
+
+                  <h4 class="zone__label zone__label--spaced">/ HONEST SCOPE</h4>
+                  <p class="protocol-text protocol-text--caution">
+                    UI, accessibility service, redaction, safety policy, Keystore-encrypted
+                    keys, floating Stop overlay, action runner, OpenAI-compatible client —
+                    all wired. <em>Vision is not implemented yet.</em>
+                  </p>
+
+                  <dl class="spec spec--dense">
+                    <div><dt>Platform</dt><dd>Android</dd></div>
+                    <div><dt>Identity</dt><dd>Material 3 Expressive</dd></div>
+                    <div><dt>License</dt><dd>MIT</dd></div>
+                    <div><dt>Status</dt><dd>Archived</dd></div>
+                    <div><dt>Source</dt><dd><a class="ext-link" href="https://github.com/TherealCitali/TaskPilot" rel="noopener noreferrer" target="_blank">github.com/Citali/TaskPilot<span class="ext-arrow" aria-hidden="true"> ↗</span></a></dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </article>
+
+      <article class="entry entry--lunartune-desktop" id="lunartune-desktop">
+        <div class="entry__index" aria-hidden="true">
+              <span class="entry__num">04</span>
+              <span class="entry__num-label">/ ENTRY</span>
+            </div>
+      <div class="scroll-reveal scroll-reveal--right" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <div class="entry__body entry__body--reverse">
+              <header class="entry__head">
+                <p class="entry__kicker">
+                  <span class="kicker-dot" aria-hidden="true"></span>
+                  DESKTOP / COMPOSE MULTIPLATFORM / MEDIA
+                </p>
+                <div class="entry__title-row">
+                  <img class="entry__icon" src="assets/projects/lunartune-desktop.webp" alt="LunarTune Desktop launcher icon" loading="lazy" width="48" height="48">
+                  <h3 class="entry__title entry__title--lg">LunarTune Desktop</h3>
+                </div>
+                <p class="entry__tagline">
+                  Desktop edition of LunarTune. Windows first, with Linux and macOS
+                  distribution formats declared in the Gradle build.
+                </p>
+
+                <ul class="tag-row" aria-label="Tech stack">
+                  <span class="tag-chip">COMPOSE MULTIPLATFORM</span>
+                  <span class="tag-chip">JVM</span>
+                  <span class="tag-chip">LAVAPLAYER</span>
+                  <span class="tag-chip">GPL</span>
+                </ul>
+              </header>
+
+              <div class="entry__zones entry__zones--compact">
+                <div class="zone">
+                  <h4 class="zone__label">/ DESCRIPTION</h4>
+                  <p>
+                    Compose Multiplatform desktop client for LunarTune. Delivers a three-pane UI, word-synced lyrics, and stream resolution, directly utilizing the same core libraries as the mobile version.
+                  </p>
+                </div>
+                <div class="zone zone--tech">
+                  <h4 class="zone__label">/ TECHNICAL</h4>
+                  <dl class="spec">
+                    <div><dt>Platform</dt><dd>Desktop · Windows / Linux / macOS</dd></div>
+                    <div><dt>Stack</dt><dd>Compose Multiplatform · JVM</dd></div>
+                    <div><dt>Engine</dt><dd>LavaPlayer · Java Sound</dd></div>
+                    <div><dt>Lyrics</dt><dd>BetterLyrics · LrcLib · KuGou · +4</dd></div>
+                    <div><dt>License</dt><dd>GNU (GPL)</dd></div>
+                    <div><dt>Status</dt><dd>Foundational stage</dd></div>
+                    <div><dt>Source</dt><dd><a class="ext-link" href="https://github.com/cognitiveshadows03/LunarTune-Desktop" rel="noopener noreferrer" target="_blank">github.com/CS03/LunarTune-Desktop<span class="ext-arrow" aria-hidden="true"> ↗</span></a></dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </article>
+
+
+    </section>
+
+    <section class="profile" id="about" aria-labelledby="profile-heading">
+      <div class="scroll-reveal scroll-reveal--up" data-reveal-state="hidden">
+        <div class="scroll-reveal__panel">
+          <header class="section-head">
+            <div class="section-head__index">
+              <span class="section-num">§ 03</span>
+              <span class="section-rule" aria-hidden="true"></span>
+            </div>
+            <h2 class="section-title" id="profile-heading">PROFILE</h2>
+          </header>
+
+          <div class="profile__grid">
+            <aside class="profile__aside">
+              <dl class="meta-stack">
+                <div class="meta-row"><dt>INDEX</dt><dd>001/∞</dd></div>
+                <div class="meta-row"><dt>RECORD</dt><dd>CS03—ARCHIVE</dd></div>
+                <div class="meta-row"><dt>VERSION</dt><dd>7.6.0-Alpha</dd></div>
+                <div class="meta-row"><dt>FILED</dt><dd>2026</dd></div>
+                <div class="meta-row"><dt>HANDLE A</dt><dd>CognitiveShadows03</dd></div>
+                <div class="meta-row"><dt>HANDLE B</dt><dd>TherealCitali</dd></div>
+                <div class="meta-row"><dt>RELATION</dt><dd>Same builder</dd></div>
+                <div class="meta-row"><dt>ROLE</dt><dd>Tech explorer · Photographer</dd></div>
+                <div class="meta-row"><dt>STATUS</dt><dd>Student</dd></div>
+                <div class="meta-row"><dt>FOCUS</dt><dd>Android · ADB · OSS</dd></div>
+                <div class="meta-row"><dt>LAST.FM</dt><dd>Cognitive_Soul</dd></div>
+                <div class="meta-row"><dt>ANILIST</dt><dd>Cognitiveshadows03</dd></div>
+              </dl>
+              <p class="profile__aside-note">
+                Independent Android and Desktop builds. Smart Automation and opesource apps. Kept off the corporate index
+              </p>
+            </aside>
+
+            <div class="profile__main">
+              <div class="profile__block">
+                <h3 class="profile__block-title">The short version.</h3>
+                <p class="profile__block-text">
+                  Tech explorer. Psychology nerd. I bounce between communities,
+                  helping where I can and learning along the way.
+                </p>
+              </div>
+
+              <div class="profile__block">
+                <h3 class="profile__block-label">/ INTO</h3>
+                <ul class="profile__list">
+                  <li>
+                    <span class="profile__list-key">Android</span>
+                    <span class="profile__list-text">App architecture, exploring gems, breaking things to see how they work.</span>
+                  </li>
+                  <li>
+                    <span class="profile__list-key">Kotlin</span>
+                    <span class="profile__list-text">Jetpack Compose, Material 3, building apps that don't suck</span>
+                  </li>
+                  <li>
+                    <span class="profile__list-key">Anime</span>
+                    <span class="profile__list-text">Romance and slice-of-life. Running a massive watchlist that I will probably never finish.</span>
+                  </li>
+                  <li>
+                    <span class="profile__list-key">Music</span>
+                    <span class="profile__list-text">J-pop, Vocaloid, and anything with a good bassline.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="profile__block">
+                <h3 class="profile__block-label">/ DEVICES</h3>
+                <ul class="profile__list">
+                  <li>
+                    <span class="profile__list-key">Phone</span>
+                    <span class="profile__list-text">Motorola One Power (2018) · 4GB RAM — forces me to optimise projects like a maniac</span>
+                  </li>
+                  <li>
+                    <span class="profile__list-key">Laptop</span>
+                    <span class="profile__list-text">Uhh.. just.... don't ask... Nevermind it</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="profile__block">
+                <h3 class="profile__block-label">/ GAMES · PLAYED DAILY</h3>
+                <ol class="profile__numbered">
+                  <li>Genshin Impact</li>
+                  <li>Honkai Star Rail</li>
+                  <li>Minecraft</li>
+                  <li>Forza</li>
+                </ol>
+              </div>
+
+              <div class="profile__block">
+                <h3 class="profile__block-label">/ CURRENTLY</h3>
+                <p class="profile__block-text">
+                  Currently deep in the LunarTune ecosystem. Building the Android client and the Compose Multiplatform Desktop edition, while managing the shared JVM core and lyrics pipeline. TaskPilot is on ice until this ships.
+                </p>
+              </div>
+            </div>
+
+            <div class="profile__tools">
+              <h3 class="zone__label">/ WORKING WITH</h3>
+              <ul class="tool-list">
+                <li>Android · ADB · Root · ROM</li>
+                <li>Kotlin · Jetpack Compose</li>
+                <li>Compose Multiplatform · JVM</li>
+                <li>Accessibility Service</li>
+                <li>Discord OAuth2 + PKCE</li>
+                <li>OpenAI-compatible APIs</li>
+                <li>InnerTube · LavaPlayer</li>
+                <li>Git · Open-source workflows</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <span class="scroll-reveal__impact" aria-hidden="true"></span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="archive-footer" id="contact">
+    <div class="footer-rule" aria-hidden="true"></div>
+
+    <div class="footer-grid">
+      <div class="footer-block footer-block--closing">
+        <div class="scroll-reveal" data-reveal-state="hidden">
+          <div class="scroll-reveal__panel">
+            <p class="footer-closing">
+              END OF RECORD.<br>
+              <span class="footer-closing-accent">NOT END OF WORK.</span>
+            </p>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="footer-block">
+        <div class="scroll-reveal scroll-reveal--up" data-reveal-state="hidden">
+          <div class="scroll-reveal__panel">
+            <h2 class="footer-label">/ CONTACT</h2>
+            <ul class="footer-links">
+              <li>
+                <a class="ext-link" href="https://github.com/cognitiveshadows03" rel="noopener noreferrer" target="_blank">
+                  GitHub · CognitiveShadows03<span class="ext-arrow" aria-hidden="true"> ↗</span>
+                </a>
+              </li>
+              <li>
+                <a class="ext-link" href="https://github.com/TherealCitali" rel="noopener noreferrer" target="_blank">
+                  GitHub · TherealCitali<span class="ext-arrow" aria-hidden="true"> ↗</span>
+                </a>
+              </li>
+              <li>
+                <a class="ext-link" href="https://www.instagram.com/7h3.qu13t.0n3" rel="noopener noreferrer" target="_blank">
+                  Instagram · 7h3.qu13t.0n3<span class="ext-arrow" aria-hidden="true"> ↗</span>
+                </a>
+              </li>
+              <li>
+                <a class="ext-link" href="https://discord.com/users/kuze.masaki" rel="noopener noreferrer" target="_blank">
+                  Discord · Masaki Kuze<span class="ext-arrow" aria-hidden="true"> ↗</span>
+                </a>
+              </li>
+              <li>
+                <a class="ext-link" href="https://t.me/cognitiveshadows03" rel="noopener noreferrer" target="_blank">
+                  Telegram · cognitiveshadows03<span class="ext-arrow" aria-hidden="true"> ↗</span>
+                </a>
+              </li>
+              <li>
+                <a class="ext-link" href="https://anilist.co/user/Cognitiveshadows03/" rel="noopener noreferrer" target="_blank">
+                  AniList · Cognitiveshadows03<span class="ext-arrow" aria-hidden="true"> ↗</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="footer-block">
+        <div class="scroll-reveal scroll-reveal--up" data-reveal-state="hidden">
+          <div class="scroll-reveal__panel">
+            <h2 class="footer-label">/ COLOPHON</h2>
+            <dl class="meta-stack meta-stack--footer">
+              <div class="meta-row"><dt>BUILT WITH</dt><dd>HTML · CSS · JS</dd></div>
+              <div class="meta-row"><dt>FONT</dt><dd>Anton · system</dd></div>
+              <div class="meta-row"><dt>HOSTED</dt><dd>Vercel</dd></div>
+            </dl>
+          </div>
+          <span class="scroll-reveal__impact" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">CS03 — ARCHIVE</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">UNLISTED</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">KOTLIN · MATERIAL 3 · ANDROID</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">LUNARTUNE</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">SHADOWRPC</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">TASKPILOT</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">LUNARTUNE DESKTOP</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">THE REPOSITORY IS THE RÉSUMÉ</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">CS03 — ARCHIVE</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">UNLISTED</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">KOTLIN · MATERIAL 3 · ANDROID</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">LUNARTUNE</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">SHADOWRPC</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">TASKPILOT</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">LUNARTUNE DESKTOP</span>
+          <span class="marquee__dot" aria-hidden="true"></span>
+          <span class="marquee__item">THE REPOSITORY IS THE RÉSUMÉ</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-base">
+      <span class="mono">CS03—Labs</span>
+      <span class="mono footer-year">— <span data-year>2026</span> —</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
